@@ -1,4 +1,4 @@
-# Gmail MCP Local Agent (LangGraph + OpenRouter)
+# ChatGmailMCP Local Agent (LangGraph + LocalMCPServer + OpenRouter)
 
 Projeto de portfólio que cria um **servidor MCP local** para o Gmail (usando a **Gmail API oficial**) e um **agente/cliente** que conversa via chat e chama ferramentas MCP para listar, ler, resumir, enviar e modificar emails.
 
